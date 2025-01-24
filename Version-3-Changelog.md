@@ -6,7 +6,7 @@
 - Fixed Survey Wall insets UI issue for apps that target Android api 35+ running on Android 15 devices
 - Fixed back button issue when enableOnBackInvokedCallback = true in AndroidManifest.xml
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.0">v3.5.0</a>(Dec 16, 2024)
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.0">v3.5.0</a> (Dec 16, 2024)
 - Added TapResearch.setRewardCallback public api
 - Added app set ID for better play store app tracking
 
