@@ -1,80 +1,82 @@
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.2">v3.5.2</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.2">v3.5.2</a> (Jan 16, 2025)
 - Fixed edge-case crash in Survey Wall onDestroy
  
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.1">v3.5.1</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.1">v3.5.1</a> (Dec 19, 2024)
+- Deprecated, please use v3.5.2
 - Fixed Survey Wall insets UI issue for apps that target Android api 35+ running on Android 15 devices
 - Fixed back button issue when enableOnBackInvokedCallback = true in AndroidManifest.xml
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.0">v3.5.0</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.0">v3.5.0</a>(Dec 16, 2024)
 - Added TapResearch.setRewardCallback public api
 - Added app set ID for better play store app tracking
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.1">v3.4.1</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.1">v3.4.1</a> (Dec 16, 2024)
 - added init_timestamp and is_revive=1 flag to orca sdk url for improved performance monitoring
 - suppress orca dropped-connected error being surfaced back to publisher, capture event instead
 - fixed edge-case crash on start-up
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.0">v3.4.0</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.0">v3.4.0</a> (Oct 4, 2024)
 • New feature: Wall Preview Offer Type
   - TapResearch.getSurveysForPlacement
   - TapResearch.showSurveyForPlacement
 • Improved security
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.4">v3.3.4</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.4">v3.3.4</a> (Aug 14, 2024)
 - Added TapResearch.isReady() that indicates if the SDK is ready for use
 - Fixed bug when trying to re-initialize the SDK after initially failing from being in airplane mode or no internet
 - Stability improvements
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.3">v3.3.3</a> 
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.3">v3.3.3</a> (Jul 18, 2024)
 - Improved internal logging.
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.2">v3.3.2</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.2">v3.3.2</a> (Jul 15, 2024)
 - Changed min SDK from 24 to 23 to accommodate more publishers.
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.1">v3.3.1</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.1">v3.3.1</a> (Jul 3, 2024)
 - allow orca (remote platform) to be able set dim-able transparent background for interstitials and quick questions (not banners)
 - additional 'optionalParentActivity' added to showContentForPlacement as optional parameter (non-protocol breaking)
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.0">v3.3.0</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.0">v3.3.0</a> (Jun 20, 2024)
 - Handle rare error conditions gracefully, such as the unforeseen inability to create new WebView object
 - More logging to be able to diagnose and troubleshoot mentioned conditions
 - Add stack trace and memory snapshot to remote logger
 - Use 'default' WebView caching to improve orca loadUrl performance
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.9">v3.2.9</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.9">v3.2.9</a> (Jun 4, 2024)
 - Ability to detect if the app is a react native integration and it’s plugin version
 - Ability to detect if underlying survey subsystem has encountered errors and recover and/or fail gracefully.
 - Ability to remotely toggle showContentForPlacement ‘retry’ if encounter internal error.
 - Added a screen-on listener so the SDK can preemptively determine its state and recover, if necessary.
 - Log SDK error events in order to better diagnose issues and make future improvements.
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.8--stable">v3.2.8--stable</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.8--stable">v3.2.8--stable</a> (May 22, 2024)
 - Added ability for surveys to be displayed on top of the device lock-screen
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.7">v3.2.7</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.7">v3.2.7</a> (May 2, 2024)
 - Improved sdk ready callback logic
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.6">v3.2.6</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.6">v3.2.6</a> (May 1, 2024)
 - Added screen rotate button for phones. Tablet & stability improvements
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.5">v3.2.5</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.5">v3.2.5</a> (Apr 9, 2024)
 - Stability updates, improved error handling
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.4">v3.2.4</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.4">v3.2.4</a> (Apr 5, 2024)
 - Fraud-protection, stability updates, performance improvements
 
-## v3.2.3
+## v3.2.3 (Feb 27, 2024)
 - Bug fixes, logging improvements
-## v3.2.2
+
+## v3.2.2 (Feb 7, 2024)
 - Bug fixes, offer navigation improvements
 
-## v3.2.1
+## v3.2.1 (Jan 25, 2024)
 - Add quick question capability, stability updates
 
-## v3.1.1-beta6
+## v3.1.1-beta6 (Jul 14, 2023)
 - Bug Fixes
 
-## v3.1.1-beta3
+## v3.1.1-beta3 (Dec 12, 2023)
 - Bug Fixes
 
 ## v3.1.1-beta1
