@@ -2,7 +2,7 @@
 **Release Date: Jan 16, 2025**
 - Fixed edge-case crash in Survey Wall onDestroy
  
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.1">v3.5.1</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.1">~~v3.5.1~~</a>
 **Release Date: Dec 19, 2024**
 > [!CAUTION]
 > Deprecated, please use v3.5.2
