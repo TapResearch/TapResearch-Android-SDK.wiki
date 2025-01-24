@@ -1,5 +1,5 @@
-Welcome to the TapResearch-Android-SDK wiki!
+Which Sdk version are you using?
 
-[3.x Changelog](https://github.com/TapResearch/TapResearch-Android-SDK/wiki/3.x-Changelog)
+[Version 3 Changelog](https://github.com/TapResearch/TapResearch-Android-SDK/wiki/3.x-Changelog)
 
-[2.x Changelog](https://github.com/TapResearch/TapResearch-Android-SDK/wiki/2.x-Changelog)
+[Version 2 Changelog](https://github.com/TapResearch/TapResearch-Android-SDK/wiki/2.x-Changelog)
