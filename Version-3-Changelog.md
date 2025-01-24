@@ -1,7 +1,9 @@
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.2">v3.5.2</a> (Jan 16, 2025)
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.2">v3.5.2</a>
+Jan 16, 2025
 - Fixed edge-case crash in Survey Wall onDestroy
  
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.1">v3.5.1</a> (Dec 19, 2024)
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.1">v3.5.1</a>
+Dec 19, 2024
 - Deprecated, please use v3.5.2
 - Fixed Survey Wall insets UI issue for apps that target Android api 35+ running on Android 15 devices
 - Fixed back button issue when enableOnBackInvokedCallback = true in AndroidManifest.xml
