@@ -1,4 +1,4 @@
-## v2.5.18
+## v2.5.18 (Jan 22, 2025)
 - Fixed insets issue for apps targeting api level 35 running on Android 15 devices
 - Fixed back button issue when enableOnBackInvokedCallback flag is true in the AndroidManifest.xml file
 
