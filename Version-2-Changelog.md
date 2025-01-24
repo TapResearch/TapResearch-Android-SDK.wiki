@@ -2,16 +2,19 @@
 - Fixed insets issue for apps targeting api level 35 running on Android 15 devices
 - Fixed back button issue when enableOnBackInvokedCallback flag is true in the AndroidManifest.xml file
 
-## v2.5.9
+## v2.5.9 (Apr 12, 2023)
 - Bug fixes for SurveyPresenter instantiation.
 
-## v2.5.8
+## v2.5.8 (Apr 12, 2023)
 - Bug fix for SurveyWall Orientation lock
 
-## v2.5.7
+## v2.5.7 (Mar 8, 2023)
 - Bug fixes for SurveyWall crashes
 
-## v2.5+
+## v2.5.6 (Feb 1, 2023)
+- Fixed OnEventDismissed not firing from EventActivity
+
+## v2.5.5 (Jan 12, 2023)
 - New Events Placement feature
 - isEventAvailable method to check availability
 - bug fix when passing null or non-null for customParameters and SurveyListener
