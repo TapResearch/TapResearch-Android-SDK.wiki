@@ -1,3 +1,8 @@
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc1">v3.6.0--rc1</a>
+**Release Date: Feb 6, 2025**
+- enhanced security per Google Play Store recommendations
+- enhanced error handling around placement ready events
+
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc0">v3.6.0--rc0</a>
 **Release Date: Feb 4, 2025**
 - Support currency sale feature for Wall Preview
