@@ -2,6 +2,11 @@
 **Release Date: Feb 4, 2025**
 - Support currency sale feature for Wall Preview
 
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.3">v3.5.3</a>
+**Release Date: Feb 6, 2025**
+- enhanced security per Google Play Store recommendations
+- enhanced error handling around placement ready events
+
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.2">v3.5.2</a>
 **Release Date: Jan 16, 2025**
 - Fixed edge-case crash in Survey Wall onDestroy
