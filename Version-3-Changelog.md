@@ -1,7 +1,7 @@
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc1">v3.6.0--rc1</a>
 **Release Date: Feb 6, 2025**
-- enhanced security per Google Play Store recommendations
-- enhanced error handling around placement ready events
+- Enhanced security per Google Play Store recommendations
+- Enhanced error handling around placement ready events
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc0">v3.6.0--rc0</a>
 **Release Date: Feb 4, 2025**
@@ -9,8 +9,8 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.3">v3.5.3</a>
 **Release Date: Feb 6, 2025**
-- enhanced security per Google Play Store recommendations
-- enhanced error handling around placement ready events
+- Enhanced security per Google Play Store recommendations
+- Enhanced error handling around placement ready events
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.5.2">v3.5.2</a>
 **Release Date: Jan 16, 2025**
@@ -31,9 +31,9 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.1">v3.4.1</a>
 **Release Date: Dec 16, 2024**
-- added init_timestamp and is_revive=1 flag to orca sdk url for improved performance monitoring
-- suppress orca dropped-connected error being surfaced back to publisher, capture event instead
-- fixed edge-case crash on start-up
+- Added init_timestamp and is_revive=1 flag to orca sdk url for improved performance monitoring
+- Suppress orca dropped-connected error being surfaced back to publisher, capture event instead
+- Fixed edge-case crash on start-up
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.0">v3.4.0</a>
 **Release Date: Oct 4, 2024**
@@ -70,9 +70,9 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.9">v3.2.9</a>
 **Release Date: Jun 4, 2024**
-- Ability to detect if the app is a react native integration and it’s plugin version
-- Ability to detect if underlying survey subsystem has encountered errors and recover and/or fail gracefully.
-- Ability to remotely toggle showContentForPlacement ‘retry’ if encounter internal error.
+- Added ability to detect if the app is a react native integration and it’s plugin version
+- Added ability to detect if underlying survey subsystem has encountered errors and recover and/or fail gracefully.
+- Added ability to remotely toggle showContentForPlacement ‘retry’ if encounter internal error.
 - Added a screen-on listener so the SDK can preemptively determine its state and recover, if necessary.
 - Log SDK error events in order to better diagnose issues and make future improvements.
 
