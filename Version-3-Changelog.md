@@ -1,6 +1,6 @@
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc3">v3.6.0--rc3</a>
 **Release Date: May 6, 2025**
-- Android SDK Built with Kotlin 1.8.0 for better better cross-platform compatibility
+- Android SDK Built with Kotlin 1.8.0 for better better cross-platform compatibility, particularly react-native versions <= 0.70.0 
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc2">v3.6.0--rc2</a>
 **Release Date: May 2, 2025**
