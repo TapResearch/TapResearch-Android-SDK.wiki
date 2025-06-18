@@ -1,3 +1,12 @@
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0">v3.6.0</a>
+**Release Date: June 16, 2025**
+* android 16 compatibility re: orientation and foldable devices; hide rotate button when foldable device is fully open, show when foldable device is folded
+* no longer surface initialization timeout errors due to publisher ask
+* always surface sdk-ready regardless if any previous initialization errors have occurred
+* plethora of new orca parameters at init time for better data tracking
+* more remote logging around canShowContentForPlacement and showContentForPlacement
+* foldable device fix for banners, interstitials, and quick questions
+
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc3">v3.6.0--rc3</a>
 **Release Date: May 6, 2025**
 - Android SDK Built with Kotlin 1.8.0 for better better cross-platform compatibility, particularly react-native versions <= 0.70.0 
