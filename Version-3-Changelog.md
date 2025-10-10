@@ -2,12 +2,6 @@
 **Release Date: Oct. 9, 2025**
 * improve app cold-start performance  
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.0--rc0">v3.7.0--rc0</a>
-**Release Date: July 21, 2025**
-* Added new public initialize API that does not require context or activity parameter.  
-* Updated the content provider authorities name in order to eliminate any potential conflicts/crashes.  
-* Add portrait-lock functionality for phone.
-
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0">v3.6.0</a>
 **Release Date: June 16, 2025**
 * android 16 compatibility re: orientation and foldable devices; hide rotate button when foldable device is fully open, show when foldable device is folded
