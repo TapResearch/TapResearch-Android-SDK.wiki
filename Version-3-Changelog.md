@@ -61,8 +61,6 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.1">v3.4.1</a>
 **Release Date: Dec 16, 2024**
-- Added init_timestamp and is_revive=1 flag to orca sdk url for improved performance monitoring
-- Suppress orca dropped-connected error being surfaced back to publisher, capture event instead
 - Fixed edge-case crash on start-up
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.4.0">v3.4.0</a>
@@ -88,7 +86,6 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.1">v3.3.1</a>
 **Release Date: Jul 3, 2024**
-- allow orca (remote platform) to be able set dim-able transparent background for interstitials and quick questions (not banners)
 - additional 'optionalParentActivity' added to showContentForPlacement as optional parameter (non-protocol breaking)
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.3.0">v3.3.0</a>
@@ -96,7 +93,6 @@
 - Handle rare error conditions gracefully, such as the unforeseen inability to create new WebView object
 - More logging to be able to diagnose and troubleshoot mentioned conditions
 - Add stack trace and memory snapshot to remote logger
-- Use 'default' WebView caching to improve orca loadUrl performance
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.2.9">v3.2.9</a>
 **Release Date: Jun 4, 2024**
