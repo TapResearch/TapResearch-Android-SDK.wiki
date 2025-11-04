@@ -16,7 +16,6 @@
 * android 16 compatibility re: orientation and foldable devices; hide rotate button when foldable device is fully open, show when foldable device is folded
 * no longer surface initialization timeout errors due to publisher ask
 * always surface sdk-ready regardless if any previous initialization errors have occurred
-* plethora of new orca parameters at init time for better data tracking
 * more remote logging around canShowContentForPlacement and showContentForPlacement
 * foldable device fix for banners, interstitials, and quick questions
 
