@@ -1,13 +1,12 @@
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc0">v3.7.1--rc0</a>
 **Release Date: Nov. 18, 2025**
 - Added Grant Boost api
-- Added getPlacementDetails api
 - Added Local notifications support
 - Internal performance improvements
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.3">v3.6.3</a>
 **Release Date: Oct. 15, 2025**
-- Added getPlacementDetails new public api (optional)
+- Added getPlacementDetails api
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.2">v3.6.2</a>
 **Release Date: Oct. 14, 2025**
