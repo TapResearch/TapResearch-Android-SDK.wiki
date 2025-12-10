@@ -3,6 +3,7 @@
 - Added Grant Boost api
 - Added Local notifications support
 - Internal performance improvements
+- Cold-start performance improvements
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.3">v3.6.3</a>
 **Release Date: Oct. 15, 2025**
@@ -15,7 +16,11 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.2--beta00">v3.6.2--beta00</a>
 **Release Date: Oct. 9, 2025**
-* Improve app cold-start performance  
+* Improve app cold-start performance.
+
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.0--rc0">v3.7.0--rc0</a>
+**Release Date: July 25, 2025**
+* Internal improvements including code optimizations & obfuscation.
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0">v3.6.0</a>
 **Release Date: June 16, 2025**
