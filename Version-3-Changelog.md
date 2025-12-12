@@ -28,11 +28,11 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0">v3.6.0</a>
 **Release Date: June 16, 2025**
-* android 16 compatibility re: orientation and foldable devices; hide rotate button when foldable device is fully open, show when foldable device is folded
-* no longer surfacing initialization timeout errors
-* always surface sdk-ready regardless if any previous initialization errors have occurred
-* more remote logging around canShowContentForPlacement and showContentForPlacement
-* foldable device fix for banners, interstitials, and quick questions
+* Android 16 compatibility re: orientation and foldable devices; hide rotate button when foldable device is fully open, show when foldable device is folded
+* No longer surfacing initialization timeout errors
+* Always surface sdk-ready regardless if any previous initialization errors have occurred
+* More remote logging around canShowContentForPlacement and showContentForPlacement
+* Foldable device fix for banners, interstitials, and quick questions
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.0--rc3">v3.6.0--rc3</a>
 **Release Date: May 6, 2025**
