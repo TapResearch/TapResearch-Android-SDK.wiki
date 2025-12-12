@@ -18,7 +18,7 @@
 **Release Date: Oct. 9, 2025**
 * Improve app cold-start performance.
 
-## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.1">v3.6.1--rc0</a>
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.1">v3.6.1</a>
 **Release Date: September 2, 2025**
 * Fixed ANR crash reported by publisher
 
