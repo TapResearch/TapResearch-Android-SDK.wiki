@@ -11,8 +11,7 @@
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.2">v3.6.2</a>
 **Release Date: Oct. 14, 2025**
-- v3.6.2--beta00 promoted to v3.6.2
-  - Improve app cold-start performance
+- Improve cold-start performance
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.1">v3.6.1</a>
 **Release Date: September 2, 2025**
