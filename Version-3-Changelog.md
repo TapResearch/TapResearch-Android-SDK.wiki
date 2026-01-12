@@ -3,8 +3,9 @@
 - Fixed initialization bug
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc1">v3.7.1--rc1</a>
-**Release Date: Nov. 18, 2025**
+**Release Date: Jan 7, 2025**
 - Fixed initialization bug
+- Internal optimizations
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc0">v3.7.1--rc0</a>
 **Release Date: Nov. 18, 2025**
