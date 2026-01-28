@@ -1,10 +1,14 @@
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc2">v3.7.1--rc2</a>
+**Release Date: Jan 27, 2026**
+- Added Bonus Bar Progress information to Placement Details
+
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc1">v3.7.1--rc1</a>
-**Release Date: Jan 7, 2025**
+**Release Date: Jan 7, 2026**
 - Fixed initialization bug
 - Internal optimizations
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.6.4">v3.6.4</a>
-**Release Date: Jan. 7, 2025**
+**Release Date: Jan. 7, 2026**
 - Fixed initialization bug
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc0">v3.7.1--rc0</a>
