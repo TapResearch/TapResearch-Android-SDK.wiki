@@ -1,3 +1,9 @@
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc3">v3.7.1--rc3</a>
+**Release Date: February 2, 2026**
+• Fixed ANR crash for local notifications
+• Prevent posting of expired local notifications
+• Fixed session over-reporting
+
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc2">v3.7.1--rc2</a>
 **Release Date: Jan 27, 2026**
 - Added Bonus Bar Progress information to Placement Details
