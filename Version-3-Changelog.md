@@ -1,3 +1,7 @@
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc5">v3.7.1--rc5</a>
+**Release Date: February 27, 2026**
+- Bug fixes and performance improvements
+
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc3">v3.7.1--rc4</a>
 **Release Date: February 4, 2026**
 - Added 'category' field to TRSurvey
