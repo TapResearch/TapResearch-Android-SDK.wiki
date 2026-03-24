@@ -1,6 +1,10 @@
+## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.2">v3.7.2</a>
+**Release Date: March 23, 2026**
+- 3.7.2 promoted from 3.7.2--rc0
+
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.2--rc0">v3.7.2--rc0</a>
 **Release Date: March 10, 2026**
-- 3.7.1--rc5 promoted to 3.7.2--rc0
+- 3.7.2--rc0 promoted from 3.7.1--rc5 
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.1--rc5">v3.7.1--rc5</a>
 **Release Date: February 27, 2026**
