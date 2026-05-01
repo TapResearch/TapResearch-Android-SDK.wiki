@@ -1,7 +1,7 @@
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.0--beta02/">v3.8.0--beta02</a>
 **Release Date: May 1, 2026**
 - 3.8.0--beta02
-  - Survey wall activity 'edge-to-edge' larger screen perception.
+  - Survey wall activity 'edge-to-edge' for better overall experience and look.
   - Internal performance improvements
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.2">v3.7.2</a>
