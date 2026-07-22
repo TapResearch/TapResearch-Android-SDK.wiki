@@ -1,8 +1,13 @@
+## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.0--rc1/">v3.8.0--rc1</a>
+**Release Date: July 20, 2026**
+- 3.8.0 beta promoted to rc
+- Added platform engine and version reporting attributes in order to provide better support.
+- Fixed bug when publishers use the taskAffinity Android manifest attribute which causes the Wall to be launched as a separate process.
+
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.0--beta02/">v3.8.0--beta02</a>
 **Release Date: May 1, 2026**
-- 3.8.0--beta02
   - Survey wall activity 'edge-to-edge' for better overall experience and look.
-  - Internal performance improvements
+  - Performance improvements
 
 ## <a href="https://artifactory.tools.tapresearch.io/artifactory/webapp/#/artifacts/browse/tree/General/tapresearch-android-sdk/com/tapresearch/tapsdk/3.7.2">v3.7.2</a>
 **Release Date: March 23, 2026**
