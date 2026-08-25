@@ -1,8 +1,8 @@
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.0--rc2/">v3.8.0--rc2</a>
 **Release Date: August 11, 2026**
-- Google Play Console was flagging the SDK with a bitmap image optimization warning.  While not causing any SDK issues, the Google Play verbiage was still addressed in this release:
-• If necessary, downscale interstitial notification images.
-• Replaced direct stream-to-bitmap decoding with download-to-file first then decode.
+- Google Play Console was flagging the SDK with a bitmap image optimization warning.  While not causing any SDK issues, the Google Play verbiage was still addressed:
+  - If necessary, downscale interstitial notification images.
+  - Replaced direct stream-to-bitmap decoding with download-to-file first then decode.
 
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.0--rc1/">v3.8.0--rc1</a>
 **Release Date: July 20, 2026**
