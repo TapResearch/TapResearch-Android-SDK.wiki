@@ -1,3 +1,20 @@
+## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.1--beta03">v3.8.1--beta03</a>
+**Release Date: October 22, 2026**
+- Internal performance improvements and bug fixes.
+
+## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.7.3">v3.7.3</a>
+**Release Date: October 21, 2026**
+- Stable Release 3.7.3
+- Internal performance improvements and bug fixes.
+
+## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.1--beta02/">v3.8.1--beta02</a>
+**Release Date: October 21, 2026**
+- No changes from previous 3.8.1--beta01
+
+## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.1--beta01/">v3.8.1--beta01</a>
+**Release Date: September 22, 2026**
+- Qualifications API added
+
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.0--rc2/">v3.8.0--rc2</a>
 **Release Date: August 11, 2026**
 - Google Play Console was flagging the SDK with a bitmap image optimization warning.  While not causing any SDK issues, the Google Play verbiage was still addressed:
