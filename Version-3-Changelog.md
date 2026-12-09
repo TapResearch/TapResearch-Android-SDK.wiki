@@ -1,3 +1,10 @@
+## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.7.4">v3.7.4</a>
+**Release Date: December 9, 2026**
+- Stable Release 3.7.4
+- Updated navigation bar logic
+- Edge-to-edge wall
+- Optimized consumer rules
+
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.8.1--beta03">v3.8.1--beta03</a>
 **Release Date: October 22, 2026**
 - Internal performance improvements and bug fixes.
