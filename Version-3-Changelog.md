@@ -2,9 +2,9 @@
 **Release Date: December 16, 2026**
 - Stable Release 3.7.5
 - Expose 2 fields in TRSurvey
-  - epc — publisher's share of earnings per click, in USD; 0 on the profiler tile (no score)  
-  - conversionRate — whole-number percent; 100 when no rate is known (profiler tile and unscored campaigns)  
-  - A refresh that changes only epc or conversionRate (same surveys) doesn't fire onSurveysRefreshed; reading the surveys again returns the updated values
+  - epc: publisher's share of earnings per click, in USD; 0 on the profiler tile (no score)  
+  - conversionRate: whole-number percent; 100 when no rate is known (profiler tile and unscored campaigns)  
+  - A refresh that changes only epc or conversionRate (same surveys) doesn't fire onSurveysRefreshed; reading the surveys again returns the updated values
 
 
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.7.4">v3.7.4</a>
