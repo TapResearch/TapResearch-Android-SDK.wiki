@@ -1,3 +1,8 @@
+## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.7.6">v3.7.6</a>
+**Release Date: December 17, 2026**
+- Stable Release 3.7.6
+- Fixed wall navigation button cut-off on certain samsung devices (S24) 
+
 ## <a href="https://repo1.maven.org/maven2/com/tapresearch/tapsdk/3.7.5">v3.7.5</a>
 **Release Date: December 16, 2026**
 - Stable Release 3.7.5
